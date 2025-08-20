@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="base.css">
+    <style>
+        html, body {
+            margin: 0;
+        }
+        body {
+            background-color: #f1f1f1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrapper {
+            width: 1200px;
+            display: flex;
+            margin: 0 auto;
+            background-color: aquamarine;
+        }
+        .main {
+            display: flex;
+            flex-flow: column;
+            width: 85%;
+        }
+        .menu {
+            width: 15%;
+            background-color: rgb(22, 128, 128);
+            padding: 10px 20px 0px;
+        }
+        .header {
+            background-color: rgb(5, 108, 108);
+            min-height: 150px;
+        }
+        .content {
+            background-color: rgb(112, 212, 171);
+            min-height: 300px;
+            padding: 20px;
+        }
+        .footer {
+            background-color: rgb(99, 56, 240);
+            min-height: 150px;
+        }
+        .centralizado {
+            text-align: center;
+        }
+        img {
+            margin: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="img">
+            <h2><strong>Menu</strong></h2>
+            <ul>
+                <li><a href="pagina_inicial_t.html" target="_blank">Página Principal</a></li>
+                <li><a href="sobre_a_clinica.html" target="_blank">Sobre a Clínica</a></li>
+                <li><a href="horario_atendimento.html" target="_blank">Horário de Atendimento</a></li>
+                <li><a href="contato.html" target="_blank">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <h1 class="centralizado">Contato</h1>
+                <img class="centralizado" src="https://www.bertioga.sp.leg.br/imagens/icones-contato-azul.png/image" width="500px"> 
+            </div>
+    
+            <div class="content">
+                <h2>Telefones para contato</h2>
+                <ul>
+                    <li>WhatsApp - (11)999999999</li>
+                    <li>Telefone fixo - 40028922</li>
+                </ul>
+                <h2>Endereço da nossa Clinica</h2>
+                <p>Rua do Exemplo, Exemplo</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d58789.48440803765!2d-46.5403904!3d-22.9376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1755650523770!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <h2>Formulário para Contato</h2>
+                    <form name="signup" onsubmit="alert('Enviei o formulario');" method="POST" action="#">
+                        Nome: <input type="text" name="name" /><br>
+                        Email: <input type="text" name="email" /><br>
+                        Assunto: <input type="text" name="assunto" /><br>
+                        <textarea rows="20" cols="60" name="message"></textarea><br>
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpar</button>
+                    </form>
+            </div>
+    
+            <div class="footer">
+                <p>&copy; 2025 Ortopedia Sebas - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

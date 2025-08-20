@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario de atendimento</title>
+    <link rel="stylesheet" href="base.css">
+    <style>
+        html, body {
+            margin: 0;
+        }
+        body {
+            background-color: #f1f1f1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrapper {
+            width: 1200px;
+            display: flex;
+            margin: 0 auto;
+            background-color: aquamarine;
+        }
+        .main {
+            display: flex;
+            flex-flow: column;
+            width: 85%;
+        }
+        .menu {
+            width: 15%;
+            background-color: rgb(52, 187, 187);
+            padding: 10px 20px 0px;
+        }
+        .header {
+            background-color: rgb(5, 108, 108);
+            min-height: 150px;
+        }
+        .content {
+            background-color: rgb(112, 212, 171);
+            min-height: 300px;
+            padding: 20px;
+        }
+        .footer {
+            background-color: rgb(99, 56, 240);
+            min-height: 150px;
+        }
+        .centralizado {
+            text-align: center;
+        }
+        img {
+            margin: auto;
+            display: block;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th {
+            background-color: #006699;
+            color: white;
+            text-align: center;
+        }
+
+        table td, table th {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <h2><strong>Menu</strong></h2>
+            <ul>
+                <li><a href="pagina_inicial_t.html" target="_blank">Página Principal</a></li>
+                <li><a href="sobre_a_clinica.html" target="_blank">Sobre a Clínica</a></li>
+                <li><a href="horario_atendimento.html" target="_blank">Horário de Atendimento</a></li>
+                <li><a href="contato.html" target="_blank">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <h1 class="centralizado">Horario de Atendimento e Serviços</h1>
+                <img class="centralizado" src="https://static.vecteezy.com/ti/vetor-gratis/p1/9225618-calendario-tabela-icone-design-gratis-vetor.jpg" width="350px"> 
+            </div>
+    
+            <div class="content">
+                <h2>Nossos Serviços</h2>
+                <p>
+                    A <strong>Ortopedia Sebas</strong> oferece diversos serviços especializados para garantir o cuidado completo 
+                    da sua saúde óssea e articular. Contamos com consultas, exames e tratamentos que se adaptam às necessidades 
+                    dos nossos pacientes, sempre com profissionais qualificados e atendimento humanizado.
+                </p>
+
+                <h3>Tabela de Preços</h3>
+                <table sumary="Esta tabela se refere aos serviços da clinica" width="250" cellspacing="5" cellpadding="0" align="center">
+                    <thead>
+                        <tr>
+                            <th>Serviço</th>
+                            <th>Segunda a Sexta</th>
+                            <th>Sábado</th>
+                            <th>Domingo/Feriado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Consulta Ortopédica</td>
+                            <td>R$ 200,00</td>
+                            <td>R$ 250,00</td>
+                            <td>R$ 300,00</td>
+                        </tr>
+                        <tr>
+                            <td>Exame de Imagem (Raio-X)</td>
+                            <td>R$ 150,00</td>
+                            <td>R$ 180,00</td>
+                            <td>R$ 200,00</td>
+                        </tr>
+                        <tr>
+                            <td>Fisioterapia (sessão)</td>
+                            <td>R$ 100,00</td>
+                            <td>R$ 120,00</td>
+                            <td>R$ 150,00</td>
+                        </tr>
+                        <tr>
+                            <td>Atendimento de Urgência</td>
+                            <td>R$ 250,00</td>
+                            <td>R$ 300,00</td>
+                            <td>R$ 350,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table sumary="Esta tabela se refere aos horários da clinica" width="250" cellspacing="5" cellpadding="0" align="center">
+                    <thead>
+                        <tr>
+                            <th>Serviço</th>
+                            <th>Segunda a Sexta</th>
+                            <th>Sábado</th>
+                            <th>Domingo/Feriado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Consulta Ortopédica</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 12h</td>
+                        </tr>
+                        <tr>
+                            <td>Exame de Imagem (Raio-X)</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 12h</td>
+                        </tr>
+                        <tr>
+                            <td>Fisioterapia (sessão)</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>Fechado</td>
+                        </tr>
+                        <tr>
+                            <td>Atendimento de Urgência</td>
+                            <td>24h</td>
+                            <td>24h</td>
+                            <td>24h</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+    
+            <div class="footer">
+                <p>&copy; 2025 Ortopedia Sebas - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
